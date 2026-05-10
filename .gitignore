@@ -1,0 +1,11 @@
+.dart_tool/
+.idea/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+build/
+android/.gradle/
+android/local.properties
+
